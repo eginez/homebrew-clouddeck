@@ -1,8 +1,8 @@
 cask "clouddeck" do
   arch arm: "aarch64"
 
-  version "0.4.0"
-  sha256 "f25d4436188ef7c54be52bb581ade0d93305bddd39b3c86c2a245f965fe270fd"
+  version "0.5.0"
+  sha256 "634ce0d8c5a07c20d3f1997cfdf8faf22c94372bec7d745a889a07545d09dcc5"
 
   url "https://github.com/eginez/clouddeck-releases/releases/download/v#{version}/CloudDeck-#{version}-macos-#{arch}.tar.gz"
   name "CloudDeck"

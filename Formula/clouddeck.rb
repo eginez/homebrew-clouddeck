@@ -1,8 +1,8 @@
 class Clouddeck < Formula
   desc "Read only browser for your EC2 instances"
   homepage "https://clouddeck.dev"
-  url "https://github.com/eginez/clouddeck-releases/releases/download/v0.4.0/CloudDeck-0.4.0-linux-x86_64.tar.gz"
-  sha256 "daae59165e79a0c4668babe9b51aac5ca4f885621ea66c1c9ecd560ef9f92ed2"
+  url "https://github.com/eginez/clouddeck-releases/releases/download/v0.5.0/CloudDeck-0.5.0-linux-x86_64.tar.gz"
+  sha256 "507a195861753c5682d818845404795f436fbec5a2d0f8bc60bc1f7d0e16c71d"
   license any_of: ["MIT", "Apache-2.0"]
 
   # Linux only. On macOS install the cask:
