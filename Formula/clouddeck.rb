@@ -1,5 +1,5 @@
 class Clouddeck < Formula
-  desc "Read only browser for your EC2 instances"
+  desc "Browse and manage AWS and Google Cloud instances"
   homepage "https://clouddeck.dev"
   url "https://github.com/eginez/clouddeck-releases/releases/download/v0.5.0/CloudDeck-0.5.0-linux-x86_64.tar.gz"
   sha256 "507a195861753c5682d818845404795f436fbec5a2d0f8bc60bc1f7d0e16c71d"
@@ -11,7 +11,11 @@ class Clouddeck < Formula
   depends_on :linux
 
   def install
-    bin.install "clouddeck"
+    # The app looks for its AWS and Google Cloud providers beside the real
+    # executable, and refuses them if group or others can write to them.
+    libexec.install "clouddeck", "extensions-bundled"
+    chmod_R "go-w", libexec
+    bin.install_symlink libexec/"clouddeck"
     (share/"applications").install "clouddeck.desktop"
     share.install "share/icons"
     doc.install "README.txt"
@@ -26,5 +30,7 @@ class Clouddeck < Formula
 
   test do
     assert_match version.to_s, shell_output("#{bin}/clouddeck --version")
+    assert_path_exists libexec/"extensions-bundled/aws/libaws.so"
+    assert_path_exists libexec/"extensions-bundled/gcp/libgcp.so"
   end
 end

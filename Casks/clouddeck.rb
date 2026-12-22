@@ -6,7 +6,7 @@ cask "clouddeck" do
 
   url "https://github.com/eginez/clouddeck-releases/releases/download/v#{version}/CloudDeck-#{version}-macos-#{arch}.tar.gz"
   name "CloudDeck"
-  desc "Read only browser for your EC2 instances"
+  desc "Browse and manage AWS and Google Cloud instances"
   homepage "https://clouddeck.dev"
 
   livecheck do
