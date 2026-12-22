@@ -3,7 +3,7 @@ class Clouddeck < Formula
   homepage "https://clouddeck.dev"
   url "https://github.com/eginez/clouddeck-releases/releases/download/v0.5.0/CloudDeck-0.5.0-linux-x86_64.tar.gz"
   sha256 "507a195861753c5682d818845404795f436fbec5a2d0f8bc60bc1f7d0e16c71d"
-  license any_of: ["MIT", "Apache-2.0"]
+  license "PolyForm-Small-Business-1.0.0"
 
   # Linux only. On macOS install the cask:
   #   brew install --cask eginez/clouddeck/clouddeck
