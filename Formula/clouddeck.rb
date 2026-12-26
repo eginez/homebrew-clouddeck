@@ -1,8 +1,8 @@
 class Clouddeck < Formula
   desc "Browse and manage AWS and Google Cloud instances"
   homepage "https://clouddeck.dev"
-  url "https://github.com/eginez/clouddeck-releases/releases/download/v0.6.0/CloudDeck-0.6.0-linux-x86_64.tar.gz"
-  sha256 "b545b1daed22b7777cf7419b9554aceab4b9c011e7a1975184d0ec390a10e675"
+  url "https://github.com/eginez/clouddeck-releases/releases/download/v0.7.0/CloudDeck-0.7.0-linux-x86_64.tar.gz"
+  sha256 "d797569976000c5b3654c3692dc789989137721de08cfc17a85a3cd3686e237c"
   license "PolyForm-Small-Business-1.0.0"
 
   # Linux only. On macOS install the cask:
